@@ -12,7 +12,7 @@ order: "904"
 
 ```base
 views:
-  - type: list
+  - type: cards
     name: trip 01
     filters:
       and:
