@@ -2,21 +2,21 @@
 order: "390"
 title:
   - شعر
-image:
+image: "[[Poetry.png]]"
 tags:
   - "#یادداشت"
 ---
-# اشعار حافظ
+# اشعار 
 
 ```base
 views:
   - type: cards
-    name: Hafez
+    name: حافظ
     filters:
       and:
         - file.inFolder("NOTE/Poem/Hafez")
   - type: cards
-    name: Emad Khorasani
+    name: عماد خراسانی
     filters:
       and:
         - file.inFolder("NOTE/Poem/Emad Khorasani")
