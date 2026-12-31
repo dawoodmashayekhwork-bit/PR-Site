@@ -24,6 +24,7 @@ views:
             - file.name == "Projects"
             - file.name == "About Me"
             - file.name == "NOTE"
+            - file.name == "Mirrazavi"
     sort:
       - property: order
         direction: ASC
@@ -34,7 +35,7 @@ views:
 ```
 
 
-[[Projects]] [[About Me]] [[NOTE]] <span class="glm-end"></span>
+[[Projects]] [[About Me]] [[Mirrazavi]] [[NOTE]] <span class="glm-end"></span>
 
 
 
