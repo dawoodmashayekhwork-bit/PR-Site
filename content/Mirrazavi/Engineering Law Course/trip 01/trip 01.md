@@ -15,8 +15,8 @@ views:
     name: view
     filters:
       and:
-        - file.inFolder("Mirrazavi")
-        - lesson < 23
+        - file.inFolder("Mirrazavi/trip 01")
+    
     sort:
       - property: lesson
         direction: ASC

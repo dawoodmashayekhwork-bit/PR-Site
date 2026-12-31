@@ -16,6 +16,8 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi")
+        - order > 899
+        - order < 10000
         
     sort:
       - property: order
