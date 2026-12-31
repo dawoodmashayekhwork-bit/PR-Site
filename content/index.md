@@ -27,7 +27,7 @@ views:
             - file.name == "Mirrazavi"
     sort:
       - property: order
-        direction: ASC
+        direction: DESC
     direction: asc
     image: note.image
     cardSize: 200
