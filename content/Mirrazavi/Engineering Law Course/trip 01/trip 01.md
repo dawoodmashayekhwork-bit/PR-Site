@@ -5,14 +5,14 @@ image:
 tags:
   - حقوق_مهندسی
   - میررضوی
-order: "900"
+order: "901"
 ---
 # سفر اول 
 
 ```base
 views:
   - type: list
-    name: view
+    name: سفر اول
     filters:
       and:
         - file.inFolder("Mirrazavi/trip 01")
@@ -20,10 +20,5 @@ views:
     sort:
       - property: lesson
         direction: ASC
-    direction: asc
-    image: note.cover
-    cardSize: 200
-  - type: table
-    name: View
 
 ```
