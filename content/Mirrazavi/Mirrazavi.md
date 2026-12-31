@@ -52,4 +52,16 @@ views:
 
 ```
 
-[[CASE| پرونده های حقوقی]]
+
+# پرونده ها 
+```base
+views:
+  - type: cards
+    name: پرونده های حقوقی
+    filters:
+      and:
+        - file.inFolder("Mirrazavi/CASE/")
+    sort:
+      - property: order
+        direction: ASC
+```

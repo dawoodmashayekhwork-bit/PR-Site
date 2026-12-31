@@ -14,7 +14,7 @@ views:
     name: پرونده های حقوقی
     filters:
       and:
-        - file.inFolder("Mirrazavi/case/")
+        - file.inFolder("Mirrazavi/CASE/")
     sort:
       - property: order
         direction: ASC
