@@ -15,7 +15,7 @@ views:
     filters:
       and:
         - file.inFolder("NOTE/Poem/Hafez")
- - type: cards
+  - type: cards
     name: Emad Khorasani
     filters:
       and:
