@@ -1,11 +1,11 @@
 ---
-title:  سفر دوم
+title: سفر دوم
 draft: false
-image: 
+image:
 tags:
   - حقوق_مهندسی
   - میررضوی
-order: "900"
+order: "902"
 ---
 # سفر دوم 
 
