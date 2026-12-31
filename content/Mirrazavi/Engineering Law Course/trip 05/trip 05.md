@@ -12,7 +12,7 @@ order: "905"
 ```base
 views:
   - type: cards
-    name: trip 01
+    name: trip 05
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 05")
