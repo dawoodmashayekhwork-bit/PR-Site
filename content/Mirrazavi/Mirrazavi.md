@@ -63,5 +63,6 @@ views:
         - file.inFolder("Mirrazavi/CASE/")
     sort:
       - property: order
-        direction: ASC
+        direction: DESC
+
 ```
