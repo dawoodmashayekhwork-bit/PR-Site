@@ -2,7 +2,7 @@
 ```base
 views:
   - type: cards
-    name: trip 01
+    name: سفر 01
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 01")
@@ -10,7 +10,7 @@ views:
       - property: lesson
         direction: ASC
   - type: cards
-    name: trip 02
+    name: سفر 02
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 02")
@@ -18,7 +18,7 @@ views:
       - property: lesson
         direction: ASC
   - type: cards
-    name: trip 03
+    name: سفر 03
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 03")
@@ -26,7 +26,7 @@ views:
       - property: lesson
         direction: ASC
   - type: cards
-    name: trip 04
+    name: سفر 04
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 04")
@@ -34,7 +34,7 @@ views:
       - property: lesson
         direction: ASC
   - type: cards
-    name: trip 05
+    name: سفر 05
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 05")
