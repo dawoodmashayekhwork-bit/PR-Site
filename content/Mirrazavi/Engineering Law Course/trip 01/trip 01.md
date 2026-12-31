@@ -12,7 +12,7 @@ order: "901"
 ```base
 views:
   - type: list
-    name: سفر اول
+    name: trip 01
     filters:
       and:
         - file.inFolder("Mirrazavi/trip 01")
