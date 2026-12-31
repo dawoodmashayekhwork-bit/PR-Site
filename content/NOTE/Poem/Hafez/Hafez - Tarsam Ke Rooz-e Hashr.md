@@ -31,4 +31,4 @@ tags:
 ## پیوندها
 
 - [[Qualified-Executor/Executor E03|جلسه سوم ـ دوره مسئولیت‌های مجری ذی‌صلاح]]
-- [[Poem/Hafez/Hafez - Tarsam Ke Sarfe Nakonad|بیت مشابه: ترسم که صرفه نکند روز واپسین]]
+- [[Hafez - Tarsam Ke Sarfe Nakonad|بیت مشابه: ترسم که صرفه نکند روز واپسین]]

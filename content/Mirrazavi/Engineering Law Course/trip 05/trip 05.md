@@ -1,5 +1,5 @@
 ---
-title:  سفر پنجم
+title:  سفر 5
 draft: false
 image: 
 tags:

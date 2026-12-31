@@ -50,5 +50,5 @@ tags:
 ## پیوندها
 
 - [[Qualified-Executor/Executor E03|جلسه سوم ـ دوره مسئولیت‌های مجری ذی‌صلاح]]
-- [[Poem/Hafez/Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
+- [[Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
 -  [شمارهٔ ۳۰ - یکیست](https://ganjoor.net/emad/ghazal/sh30)

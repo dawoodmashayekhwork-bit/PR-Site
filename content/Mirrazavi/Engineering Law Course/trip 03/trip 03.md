@@ -1,5 +1,5 @@
 ---
-title:  سفر سوم
+title:  سفر 3
 draft: false
 image: 
 tags:

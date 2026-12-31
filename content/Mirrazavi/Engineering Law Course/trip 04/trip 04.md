@@ -1,5 +1,5 @@
 ---
-title:  سفر چهارم
+title:  سفر 4
 draft: false
 image: 
 tags:

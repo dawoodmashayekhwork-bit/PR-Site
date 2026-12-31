@@ -484,17 +484,17 @@ order: "913"
 
 ## شعر پایانی و جمع‌بندی
 
-### [[Poem/Hafez/Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
+### [[Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
 
 > ترسم که روز حشر عنان بر عنان رود  
 > تسبیح شیخ و جام رند شرابخوار
 
-### [[Poem/Hafez/Hafez - Tarsam Ke Sarfe Nakonad|ترسم که صرفه نکند روز واپسین]]
+### [[Hafez - Tarsam Ke Sarfe Nakonad|ترسم که صرفه نکند روز واپسین]]
 
 > ترسم که صرفه نکند روز واپسین  
 > نان حلال شیخ ز آب حرام ما
 
-### [[Poem/Emad Khorasani/Emad Khorasani - In Hame Jang-o Jadal|این همه جنگ و جدل حاصل کوته‌نظری است]]
+### [[Emad Khorasani - In Hame Jang-o Jadal|این همه جنگ و جدل حاصل کوته‌نظری است]]
 
 > پیش ما سوختگان مسجد و میخانه یکیست  
 > حرم و دیر یکی، سبحه و پیمانه یکیست
@@ -540,9 +540,9 @@ order: "913"
 
 ### اشعار
 
-- [[Poem/Hafez/Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
-- [[Poem/Hafez/Hafez - Tarsam Ke Sarfe Nakonad|ترسم که صرفه نکند روز واپسین]]
-- [[Poem/Emad Khorasani/Emad Khorasani - In Hame Jang-o Jadal|این همه جنگ و جدل حاصل کوته‌نظری است]]
+- [[Hafez - Tarsam Ke Rooz-e Hashr|ترسم که روز حشر عنان بر عنان رود]]
+- [[Hafez - Tarsam Ke Sarfe Nakonad|ترسم که صرفه نکند روز واپسین]]
+- [[Emad Khorasani - In Hame Jang-o Jadal|این همه جنگ و جدل حاصل کوته‌نظری است]]
 
 ### مفاهیم حقوقی و اجرایی
 

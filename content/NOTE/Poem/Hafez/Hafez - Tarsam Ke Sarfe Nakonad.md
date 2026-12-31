@@ -57,4 +57,4 @@ tags:
 ## پیوندها
 
 - [[Qualified-Executor/Executor E03|جلسه سوم ـ دوره مسئولیت‌های مجری ذی‌صلاح]]
-- [[Poem/Hafez/Hafez - Tarsam Ke Rooz-e Hashr|بیت پایانی: ترسم که روز حشر عنان بر عنان رود]]
+- [[Hafez - Tarsam Ke Rooz-e Hashr|بیت پایانی: ترسم که روز حشر عنان بر عنان رود]]

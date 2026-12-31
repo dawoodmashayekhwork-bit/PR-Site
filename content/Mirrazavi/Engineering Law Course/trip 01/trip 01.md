@@ -1,7 +1,7 @@
 ---
-title:  سفر اول
+title: سفر 1
 draft: false
-image: 
+image:
 tags:
   - حقوق_مهندسی
   - میررضوی
