@@ -1,7 +1,7 @@
 ---
 title: سفر دوم
 draft: false
-image:
+image: 
 tags:
   - حقوق_مهندسی
   - میررضوی
@@ -9,20 +9,15 @@ order: "902"
 ---
 # سفر دوم 
 
+
 ```base
 views:
   - type: list
-    name: view
+    name: trip 01
     filters:
       and:
-        - file.inFolder("Mirrazavi/trip 02")
+        - file.inFolder("Mirrazavi/Engineering Law Course/trip 02")
     sort:
-      - property: lesson
+      - property: file.name
         direction: ASC
-    direction: asc
-    image: note.cover
-    cardSize: 200
-  - type: table
-    name: View
-
 ```

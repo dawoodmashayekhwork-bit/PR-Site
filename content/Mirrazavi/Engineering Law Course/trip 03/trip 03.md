@@ -9,20 +9,15 @@ order: "903"
 ---
 # سفر سوم 
 
+
 ```base
 views:
   - type: list
-    name: view
+    name: trip 01
     filters:
       and:
-        - file.inFolder("Mirrazavi/trip 03")
+        - file.inFolder("Mirrazavi/Engineering Law Course/trip 03")
     sort:
-      - property: lesson
+      - property: file.name
         direction: ASC
-    direction: asc
-    image: note.cover
-    cardSize: 200
-  - type: table
-    name: View
-
 ```
