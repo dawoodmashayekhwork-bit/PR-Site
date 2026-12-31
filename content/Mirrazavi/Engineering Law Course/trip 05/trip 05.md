@@ -17,6 +17,6 @@ views:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 05")
     sort:
-      - property: file.name
+      - property: lesson
         direction: ASC
 ```
