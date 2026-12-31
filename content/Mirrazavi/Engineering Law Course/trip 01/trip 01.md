@@ -20,5 +20,4 @@ views:
     sort:
       - property: lesson
         direction: ASC
-
 ```
