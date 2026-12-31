@@ -15,7 +15,7 @@ views:
     name: trip 01
     filters:
       and:
-        - file.inFolder("content/Mirrazavi/Engineering Law Course/trip 01")
+        - file.inFolder("Mirrazavi/Engineering Law Course/trip 01")
     sort:
       - property: file.name
         direction: ASC
