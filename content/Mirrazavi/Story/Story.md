@@ -13,6 +13,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Story/")
+        - order != "950"
     sort:
       - property: order
         direction: ASC
