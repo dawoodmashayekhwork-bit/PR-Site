@@ -10,6 +10,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 01")
+        - order != "901"
     sort:
       - property: lesson
         direction: ASC
@@ -18,6 +19,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 02")
+        - order != "902"
     sort:
       - property: lesson
         direction: ASC
@@ -26,6 +28,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 03")
+        - order != "903"
     sort:
       - property: lesson
         direction: ASC
@@ -34,6 +37,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 04")
+        - order != "904"
     sort:
       - property: lesson
         direction: ASC
@@ -42,7 +46,9 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Engineering Law Course/trip 05")
+        - order != "905"
     sort:
       - property: lesson
         direction: ASC
+
 ```

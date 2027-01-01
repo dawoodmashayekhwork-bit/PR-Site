@@ -61,8 +61,10 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/CASE/")
+        - order != "2000"
     sort:
       - property: order
         direction: DESC
 
 ```
+

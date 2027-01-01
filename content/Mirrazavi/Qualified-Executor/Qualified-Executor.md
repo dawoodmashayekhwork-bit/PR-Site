@@ -17,6 +17,7 @@ views:
     filters:
       and:
         - file.inFolder("Mirrazavi/Qualified-Executor/")
+        - order != "910"
     sort:
       - property: order
         direction: ASC
