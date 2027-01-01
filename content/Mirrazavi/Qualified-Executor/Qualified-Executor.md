@@ -19,6 +19,6 @@ views:
         - file.inFolder("Mirrazavi/Qualified-Executor/")
     sort:
       - property: order
-        direction: DESC
+        direction: ASC
 
 ```
