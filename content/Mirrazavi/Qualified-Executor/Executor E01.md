@@ -3,7 +3,6 @@ title: جلسه اول ـ دوره مسئولیت‌های مجری ذی‌صل�
 course: مجری ذی‌صلاح
 year: 1403
 lesson: 1
-date: 1403-02-28
 instructor: کامیار میررضوی
 source: "[[Executor-Text-E01]]"
 tags:
